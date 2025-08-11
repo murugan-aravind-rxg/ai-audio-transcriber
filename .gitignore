@@ -1,0 +1,7 @@
+# ai-audio-transcriber
+.idea
+__pycache__/
+
+generate_test_data.py
+quick_check.py
+test_audio_transcriber.py
